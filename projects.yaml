@@ -4673,3 +4673,9 @@ projects:
     pypi_id: purgedcv
     category: financial-data
     labels: ["sklearn"]
+  - name: PDF Craft
+    github_id: oomol-lab/pdf-craft
+    pypi_id: pdf-craft
+    docs_url: https://pdfcraft.ai/docs/getting-started/overview/
+    category: ocr
+    description: Open-source layout-aware OCR library that converts scanned PDF books and research papers into Markdown or EPUB and translates books across 22 languages.
