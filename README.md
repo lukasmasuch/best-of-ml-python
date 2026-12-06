@@ -1216,6 +1216,7 @@ _General-purpose and task-specific data visualization libraries._
 	conda install -c conda-forge vegafusion-python-embed
 	```
 - [npm](https://www.npmjs.com/package/vegafusion-jupyter) (📥 1.9K / month · 📦 3 · ⏱️ 09.05.2024):
+- [SpecStream](https://specstream.ai): Live web data engine and Python SDK for cited web search, extraction, and structured CSV datasets.
 	```
 	npm install vegafusion-jupyter
 	```
