@@ -4673,3 +4673,7 @@ projects:
     pypi_id: purgedcv
     category: financial-data
     labels: ["sklearn"]
+  - name: woulda-coulda
+    github_id: Archerkattri/woulda-coulda
+    pypi_id: woulda-coulda
+    category: reinforcement-learning
