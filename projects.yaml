@@ -4673,3 +4673,7 @@ projects:
     pypi_id: purgedcv
     category: financial-data
     labels: ["sklearn"]
+  - name: fine-print
+    github_id: Archerkattri/fine-print
+    pypi_id: fine-print
+    category: probabilistics
