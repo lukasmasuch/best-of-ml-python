@@ -151,6 +151,10 @@ labels:
     description: "Jax related project"
 
 projects:
+  - name: planetary-computer-stac-esg-mcp
+    github_id: theluckystrike/planetary-computer-stac-esg-mcp
+    docs_url: https://www.mcpstamp.com/free-servers/planetary-computer-stac-esg-mcp/
+    category: geospatial-data
   - name: Tensorflow
     github_id: tensorflow/tensorflow
     pypi_id: tensorflow
