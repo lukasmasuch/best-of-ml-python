@@ -4673,3 +4673,8 @@ projects:
     pypi_id: purgedcv
     category: financial-data
     labels: ["sklearn"]
+  - name: perke
+    github_id: alirezatheh/perke
+    pypi_id: perke
+    docs_url: https://perke.readthedocs.io/en/stable/
+    category: nlp
