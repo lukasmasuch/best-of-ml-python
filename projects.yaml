@@ -1867,6 +1867,10 @@ projects:
     pypi_id: snakemake
     conda_id: bioconda/snakemake
     category: ml-experiments
+  - name: horus-runtime
+    github_id: temple-compute/horus-runtime
+    pypi_id: horus-runtime
+    category: ml-experiments
   - name: sacred
     github_id: IDSIA/sacred
     pypi_id: sacred
