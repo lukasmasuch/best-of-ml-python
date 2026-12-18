@@ -4673,3 +4673,7 @@ projects:
     pypi_id: purgedcv
     category: financial-data
     labels: ["sklearn"]
+  - name: fast-smart-llm
+    github_id: fobf/FastSmartLLM
+    pypi_id: fast-smart-llm
+    category: nlp
