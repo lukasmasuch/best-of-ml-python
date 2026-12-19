@@ -4673,7 +4673,7 @@ projects:
     pypi_id: purgedcv
     category: financial-data
     labels: ["sklearn"]
-   - name: MicroTorch
+  - name: MicroTorch
     github_id: YashrajMiyatra/microtorch
     category: ml-frameworks
     description: Lightweight pure-Python tensor autograd engine and neural network library implemented from scratch.
