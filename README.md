@@ -2823,6 +2823,7 @@ _Libraries for audio analysis, manipulation, transformation, and extraction, as 
 	git clone https://github.com/adefossez/julius
 	```
 - [PyPi](https://pypi.org/project/julius) (📥 840K / month · 📦 44 · ⏱️ 20.09.2022):
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 	```
 	pip install julius
 	```
