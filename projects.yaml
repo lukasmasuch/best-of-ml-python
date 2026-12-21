@@ -4673,3 +4673,11 @@ projects:
     pypi_id: purgedcv
     category: financial-data
     labels: ["sklearn"]
+  - name: splytters
+    github_id: gxlarson/splytters
+    pypi_id: splytters
+    homepage: https://splytters.com
+    docs_url: https://splytters.readthedocs.io/en/latest/
+    category: sklearn-utils
+    labels: ["sklearn"]
+    description: Embedding-based adversarial, overlap, balanced, grouped, and difficulty-sorted data splits behind a scikit-learn-compatible API.
