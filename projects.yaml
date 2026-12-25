@@ -4673,3 +4673,7 @@ projects:
     pypi_id: purgedcv
     category: financial-data
     labels: ["sklearn"]
+  - name: eye-verify-citations
+    github_id: lewis-hue/eye-verify-citations
+    category: nlp
+    description: Zero-dependency Python CLI and library for Crossref and OpenAlex DOI verification, retraction detection, and BibTeX metadata auditing
